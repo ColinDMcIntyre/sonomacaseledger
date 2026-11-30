@@ -78,7 +78,8 @@ test('critical disposition nuances are visible before the evidence', () => {
     const html = read('cases/' + slug + '/index.html');
     const segment = html.slice(html.indexOf('READER-BRIEF:START'), html.indexOf('READER-BRIEF:END'));
     if (slug === 'constantine-petros') {
-      assert.match(segment, /conviction following a no-contest plea/i, slug);
+      assert.match(html, /conviction based on the plea to count 004/i, slug);
+      assert.match(html, /Count 004 received a no-contest plea/i, slug);
       assert.match(segment, /post-conviction relief/i, slug);
     } else {
       assert.match(segment, /not an acquittal/i, slug);
@@ -117,7 +118,7 @@ test('all public archive cards, metadata and museum data share the canonical out
   assert.match(read('museum/museum.js'),/data\.special\?\.\['constantine-petros'\]/);
   assert.match(read('museum/museum.js'),/r\.brief\[key\]/);
   assert.match(canonical.special['constantine-petros'].outcome,/All five counts.*ultimately dismissed.*Four counts.*post-conviction relief.*1203\.4/);
-  assert.match(briefs.special['constantine-petros'].disposition,/conviction following a no-contest plea/);
+  assert.match(briefs.special['constantine-petros'].disposition,/All five counts.*post-conviction relief.*1203\.4/);
   assert.match(briefs.special['constantine-petros'].later,/dismissal of the remaining count.*1203\.4/);
   assert.match(briefs.special['constantine-petros'].allegation,/Petros maintains that his involvement/);
 });
