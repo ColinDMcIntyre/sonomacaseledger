@@ -125,9 +125,10 @@ function addParagraph(target,value){
 }
 function petros(){
   return {slug:'constantine-petros',name:'Constantine William Petros',era:'2016–2020',
-    subject:'Insurance-related proceeding and post-conviction dismissal',
-    outcome:'Four counts were dismissed in 2017. The remaining count resulted in a conviction after a no-contest plea, was reduced to a misdemeanor, and was dismissed under Penal Code § 1203.4 on September 17, 2020.',
-    details:'The 2020 dismissal was post-conviction relief; it was not an acquittal or a judicial finding of factual innocence. The available docket does not establish time actually served in custody.',
+    subject:"Insurance-related proceedings and final court resolution",
+    outcome:"All five counts involving Constantine William Petros were ultimately dismissed. Four counts were dismissed during the initial proceedings; the final count was dismissed through post-conviction relief under California Penal Code § 1203.4, and probation was terminated.",
+    details:"All five counts were ultimately dismissed, including the final count through post-conviction relief under Penal Code § 1203.4. The reviewed docket does not establish whether any custodial time was served.",
+    brief:{"allegation":"The proceedings concerned a classic Porsche and an insurance claim. An account supplied for this profile describes Petros's involvement as limited to sharing information about the vehicle with C. Hatton and denies participation in fraud. This account has not been independently verified.","disposition":"Four counts were dismissed in March 2017. The remaining count resulted in a conviction following a no-contest plea and was later dismissed.","sentence":"The court recorded the termination of formal probation in September 2020. The reviewed docket does not establish whether any custodial time was served.","later":"The court granted dismissal of the remaining count under California Penal Code § 1203.4 on September 17, 2020, completing the dismissal of all five counts. This was post-conviction relief, not an acquittal."},
     amount:'No independently established victim-loss amount displayed',
     amountType:'The case page does not equate an alleged insurance claim value with established financial loss.',
     verification:'Public docket reviewed',caseNo:'SCR-715528-1',
