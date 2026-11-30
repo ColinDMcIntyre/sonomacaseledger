@@ -37,7 +37,7 @@ function checkCase(path, brief, opts = {}) {
   assert.ok(script, path + ': JSON-LD is missing');
   const meta = JSON.parse(script[1]);
   assert.equal(meta.description, brief.lead, path + ': structured description out of sync');
-  assert.equal(meta.dateModified, briefs.editorialRevision || briefs.asOf, path + ': modification date out of sync');
+  assert.equal(meta.dateModified, brief.dateModified || briefs.editorialRevision || briefs.asOf, path + ': modification date out of sync');
   if (opts.caseNo) {
     assert.ok(html.includes('<code>' + opts.caseNo + '</code>'), path + ': court ID missing');
     assert.ok(section.includes('matching Sonoma case-detail export'), path + ': matching docket qualification absent');
@@ -111,5 +111,8 @@ test('all public archive cards, metadata and museum data share the canonical out
   }
   assert.match(read('museum/museum.js'),/data\.special\?\.\['constantine-petros'\]/);
   assert.match(read('museum/museum.js'),/r\.brief\[key\]/);
-  assert.match(canonical.special['constantine-petros'].outcome,/2017.*conviction.*September 17, 2020.*not an acquittal/);
+  assert.match(canonical.special['constantine-petros'].outcome,/All five counts.*ultimately dismissed.*Four counts.*post-conviction relief.*1203\.4/);
+  assert.match(briefs.special['constantine-petros'].disposition,/conviction following a no-contest plea/);
+  assert.match(briefs.special['constantine-petros'].later,/not an acquittal/);
+  assert.match(briefs.special['constantine-petros'].allegation,/account supplied.*not been independently verified/);
 });
