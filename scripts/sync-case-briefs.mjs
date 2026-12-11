@@ -19,7 +19,7 @@ function evidenceNote(group,slug){
   if(group==='federal')
     return 'Based on the cited federal prosecution or sentencing material; the full federal docket has not been independently audited.';
   if(group==='special')
-    return 'Based on contemporary reporting and Sonoma Superior Court docket SCR-715528-1. The developer's professional relationship is disclosed below.';
+    return "Based on contemporary reporting and Sonoma Superior Court docket SCR-715528-1. The developer's professional relationship is disclosed below.";
   if(countyMap.get(slug)?.caseNo)
     return 'Based on the supplied matching Sonoma case-detail export and cited sources; the record is not certified, complete, or continuously monitored.';
   return 'No matching Sonoma criminal case-detail docket has been independently verified. This summary relies on cited reporting or regulatory material and may not include later court actions.';
