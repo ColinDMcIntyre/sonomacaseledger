@@ -45,7 +45,7 @@ const R={
  'douglas-hollingsworth':['ponzi','notepads','An illustrative circular financial-flow diagram'],
  'stephanie-simontacchi':['tax','officeDesk','Three generic folders: bank, credit union and tax'],
  'generose-casiano-yambao':['loan','notepads','A fictional loan application; not the actual filed document'],
- 'constantine-petros':['timeline','binder','A legal-outcome timeline: 2017 count dispositions and 2020 post-conviction relief']
+ 'constantine-petros':['timeline','binder','A timeline of the classic-car insurance proceedings and subsequent court actions']
 };
 export const CASE_DIORAMAS=Object.freeze(Object.fromEntries(
  Object.entries(R).map(([slug,[kind,prop,description]])=>[slug,Object.freeze({kind,prop,description})])

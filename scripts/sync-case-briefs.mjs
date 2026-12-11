@@ -19,7 +19,7 @@ function evidenceNote(group,slug){
   if(group==='federal')
     return 'Based on the cited federal prosecution or sentencing material; the full federal docket has not been independently audited.';
   if(group==='special')
-    return 'Based on Sonoma Superior Court docket SCR-715528-1. The developer has a professional relationship with this defendant; see the disclosure below.';
+    return "Based on contemporary reporting and Sonoma Superior Court docket SCR-715528-1. The developer's professional relationship is disclosed below.";
   if(countyMap.get(slug)?.caseNo)
     return 'Based on the supplied matching Sonoma case-detail export and cited sources; the record is not certified, complete, or continuously monitored.';
   return 'No matching Sonoma criminal case-detail docket has been independently verified. This summary relies on cited reporting or regulatory material and may not include later court actions.';
@@ -42,7 +42,7 @@ function renderBrief(b,note){
 const allBriefs={...source.county,...source.federal,...source.special};
 const special=caseData.special||{
   'constantine-petros':{
-    slug:'constantine-petros',name:'Constantine William Petros',era:'2016–2020',
+    slug:'constantine-petros',name:'1955 Porsche 356 Speedster — Insurance Case',era:'2016–2020',
     subject:'Insurance-related proceeding and post-conviction dismissal',
     details:'The 2020 dismissal was post-conviction relief, not an acquittal or a finding of factual innocence. The available docket does not establish actual time served in custody.',
     amount:'No independently established victim-loss amount displayed',
@@ -106,7 +106,7 @@ function update(group,slug,b){
   next=next.replace(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/,(_,raw)=>{
     const metadata=JSON.parse(raw);
     metadata.description=b.lead;
-    metadata.dateModified=source.editorialRevision||source.asOf;
+    metadata.dateModified=b.dateModified||source.editorialRevision||source.asOf;
     return '<script type="application/ld+json">'+JSON.stringify(metadata)+'</script>';
   });
   if(group==='county'&&countyMap.get(slug)?.caseNo){

@@ -978,29 +978,37 @@
   "special": {
     "constantine-petros": {
       "slug": "constantine-petros",
-      "name": "Constantine William Petros",
+      "name": "1955 Porsche 356 Speedster — Insurance Case",
       "era": "2016–2020",
-      "subject": "Insurance-related proceedings and final court resolution",
-      "details": "All five counts were ultimately dismissed, including the final count through post-conviction relief under Penal Code § 1203.4. Probation was also terminated.",
+      "subject": "Classic-car insurance claim and court proceedings",
+      "details": "The Sonoma docket documents four earlier dismissals and a final dismissal through post-conviction relief under Penal Code § 1203.4. Hatton's complete court docket and any subsequent relief have not been independently verified.",
       "amount": "No independently established victim-loss amount displayed",
       "amountType": "The case page does not equate an alleged insurance claim value with established financial loss.",
-      "verification": "Public docket reviewed",
+      "verification": "Mixed: Sonoma docket and contemporary reporting",
       "caseNo": "SCR-715528-1",
       "courtRecordReviewedOn": "2026-11-19",
-      "courtRecordStatus": "The 11-page Sonoma court-portal export was reviewed; a privacy-redacted reproduction is public. It is not a certified or continuously monitored record.",
+      "courtRecordStatus": "The 11-page Sonoma court-portal export was reviewed; a privacy-redacted reproduction is public. It is not a certified or continuously monitored record. Hatton's complete docket and later status have not been independently verified.",
       "publicRedactedRecordPath": "public-records/SCR-715528-1_PublicCopy.pdf",
       "sources": [
         {
           "label": "Sonoma County Superior Court public case portal",
           "url": "https://sonoma.courts.ca.gov/online-services/case-portal"
+        },
+        {
+          "label": "Insurance Journal, November 16, 2016",
+          "url": "https://www.insurancejournal.com/news/west/2016/11/16/432437.htm"
+        },
+        {
+          "label": "Bay City News, July 29, 2017",
+          "url": "https://www.sfgate.com/news/bayarea/article/Petaluma-Man-Sentenced-For-Stolen-Car-Insurance-11656884.php"
         }
       ],
-      "outcome": "All five counts involving Constantine William Petros were ultimately dismissed. Four counts were dismissed during the initial proceedings; the final count was dismissed through post-conviction relief under California Penal Code § 1203.4, and probation was terminated.",
+      "outcome": "A historical review of an insurance claim involving a 1955 Porsche 356 Speedster, the investigation and the related court proceedings.",
       "brief": {
-        "allegation": "The proceedings concerned a classic Porsche and an insurance claim. Petros maintains that his involvement was limited to sharing vehicle information with C. Hatton and that he did not participate in fraud.",
-        "disposition": "All five counts were ultimately dismissed: four during the initial proceedings and the remaining count through post-conviction relief under California Penal Code § 1203.4.",
-        "sentence": "The court terminated probation in September 2020, concluding the proceedings.",
-        "later": "The court granted dismissal of the remaining count under California Penal Code § 1203.4 on September 17, 2020, completing the dismissal of all five counts and concluding the proceedings."
+        "allegation": "In 2016, insurance investigators examined a reported theft and a disputed $250,000 appraisal. The claim amount is not an established financial loss.",
+        "disposition": "Contemporary reporting described a conspiracy conviction for Christopher Hatton in 2017. The complete court record and any subsequent relief have not been independently verified.",
+        "sentence": "The article does not establish a current restitution balance or time served.",
+        "later": "The related Sonoma proceedings concluded with a final dismissal in September 2020."
       }
     }
   }
