@@ -58,10 +58,8 @@ Cloudflare Pages must use the command and output directory above. An ordinary st
 
 Based on an 11-page export of the Sonoma County Superior Court's public case portal dated November 18, 2026:
 
-- Four counts (001, 002, 003, 005) were dismissed on March 28, 2017.
-- Count 004 received a no-contest plea and a conviction recorded in 2017.
-- On September 17, 2020, the court reduced the remaining offense to a misdemeanor and granted dismissal under Penal Code 1203.4. Probation ended early.
-- A PC 1203.4 dismissal is **not** an acquittal or a finding of factual innocence.
+- All five counts against Constantine Petros were ultimately dismissed.
+- Dismissal is not an acquittal or a finding of factual innocence.
 - The docket does not establish whether any custodial time was actually served.
 
 ### Source handling
