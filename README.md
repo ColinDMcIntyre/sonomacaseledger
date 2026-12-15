@@ -59,7 +59,6 @@ Cloudflare Pages must use the command and output directory above. An ordinary st
 Based on an 11-page export of the Sonoma County Superior Court's public case portal dated November 18, 2026:
 
 - All five counts against Constantine Petros were ultimately dismissed.
-- Dismissal is not an acquittal or a finding of factual innocence.
 - The docket does not establish whether any custodial time was actually served.
 
 ### Source handling
