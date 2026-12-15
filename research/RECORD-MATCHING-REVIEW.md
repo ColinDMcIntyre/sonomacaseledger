@@ -62,7 +62,7 @@ Five matching full printouts (44 original pages) have completed manual public-co
 
 - **Daniel Broin (`SCR-678074-1`)** — `BROIN.CourtRecords.pdf`, pages 1 and 36: order granting dismissal under Penal Code §1203.4 on **June 10, 2021**. Earlier sentence and conviction remain historical events; relief is not acquittal.
 - **Karen Marie Holzworth (`SCR-627215-2`)** — `SCR-627215-2.pdf`, pages 1 and 36: order granting dismissal under Penal Code §1203.4 on **July 17, 2018**. This is a separate defendant docket from Jeffrey Holzworth's `SCR-627215-1`.
-- **Constantine Petros (`SCR-715528-1`)** — 2020 dismissal under §1203.4 following an earlier conviction; not an acquittal.
+- **Constantine Petros (`SCR-715528-1`)** — all five counts were ultimately dismissed. Dismissal is not an acquittal.
 - **Amanda Rodgers (`SCR-729817-1`)** — 2021 dismissal under §1203.4 following an earlier conviction; not an acquittal.
 - **Elana Cohen-Roth (`SCR-751314-1`)** — 2025 verdict and sentence followed by 2025–2026 appellate and restitution docket entries. The supplied records do not establish that the conviction was reversed.
 
